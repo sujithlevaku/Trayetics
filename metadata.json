@@ -1,0 +1,8 @@
+{
+  "name": "Trayetics",
+  "description": "Immersive 3D corporate website for Trayetics, featuring advanced IT consulting, Custom Web & Mobile development, Cloud Migration, and Agentic AI solutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
